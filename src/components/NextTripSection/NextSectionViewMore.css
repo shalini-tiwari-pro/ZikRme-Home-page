@@ -1,0 +1,123 @@
+.next-trip-view-more-main-div {
+    width: 97%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    overflow: hidden;
+    margin: auto;
+    gap: 10px;
+    height: 100%;
+    margin-top: 20px;
+
+}
+
+.next-trip-view-more-card {
+    width: 290px;
+    height: 260px;
+    overflow: hidden;
+
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: white;
+    margin: auto;
+    margin-bottom: 10px;
+    margin-top: 5px;
+    box-shadow: rgba(39, 38, 38, 0.35) 0px 5px 15px;
+
+
+}
+
+.next-trip-view-more-card:hover {
+    box-shadow: rgba(39, 38, 38, 0.35) 0px 5px 15px;
+    transform: scale(1.02)
+}
+
+
+.next-trip-view-more-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+
+.next-trip-view-more-card>p{
+    text-align: center;
+    line-height: 30px;
+    font-size: 14px;
+}
+
+
+@media (max-width: 1024px) {
+    .next-trip-view-more-main-div {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        gap: 10px;
+        padding: 10px 0;
+    }
+
+    .next-trip-view-more-card {
+        flex: 0 0 100%;
+        scroll-snap-align: start;
+        margin: auto;
+        height: 450px;
+
+    }
+
+
+    .next-trip-view-more-img {
+        height: 300px
+    }
+
+
+}
+
+@media (max-width: 600px) {
+    .next-trip-view-more-card {
+        flex: 0 0 100%;
+        max-width: 100%;
+        height: 350px;
+    }
+
+
+    .next-trip-view-more-img {
+        height: 200px;
+    }
+
+
+
+
+
+
+}
+@media (max-width: 600px) {
+
+    .next-trip-view-more-main-div {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 15px;
+
+        padding: 10px;
+        width: 100%;
+
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .next-trip-view-more-main-div::-webkit-scrollbar {
+        display: none;
+    }
+
+    .next-trip-view-more-card {
+        flex: 0 0 85%;
+        /* show part of next card */
+        scroll-snap-align: center;
+        height: 240px;
+    }
+
+    .next-trip-view-more-img {
+        height: 150px;
+    }
+}

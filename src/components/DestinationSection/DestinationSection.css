@@ -1,0 +1,173 @@
+.destination-section-main-div{
+    height:400px;
+   
+   
+   margin:auto;
+  margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    gap:25px
+
+}
+.destination-grid-div{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:30px;
+    justify-content: center;
+    justify-content: space-between;
+    margin-left: 20px;
+}
+.image-div {
+    background-repeat: no-repeat;
+    background-size: cover;
+  
+    height: 210px;
+    width: 360px;
+
+    border-radius: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+
+}
+
+.image-div>span{
+    font-size: 50px;
+    position: absolute;
+    top:130px;
+    left:120px;
+    color: white;
+    font-weight: 700;
+    font-family: poppins;
+}
+.kashmir-image-div>span {
+    position: absolute;
+    top: 130px;
+    left: 100px;
+}
+.destination-grid-div>div{
+  
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  
+
+}
+.image-div:hover{
+    box-shadow: rgba(39, 38, 38, 0.35) 0px 5px 15px;
+        transform: scale(1.02)
+}
+.destination-heading-div>h1{
+    text-align: center;
+    font-size: 40px;
+    font-family: Times New Roman;
+}
+.para-div{
+    width:330px;
+  
+    text-align: center;
+}
+.para-div p{
+    font-weight: 500;
+    color: rgb(62, 61, 59);
+}
+.explore-more-btn-div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ 
+}
+.explore-more-btn
+{
+    padding: 8px 40px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    color: rgb(8, 103, 187);
+    border: 1px solid rgb(15, 118, 202);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+
+}
+
+.explore-more-btn:hover
+ {
+    background-color: rgb(8, 116, 211);
+    color: white;
+    box-shadow: rgba(39, 38, 38, 0.35) 0px 5px 15px;
+    transform: scale(1.02)
+}
+@media (max-width: 600px) {
+
+    .destination-grid-div {
+        display: flex;
+        /* change grid → flex */
+        overflow-x: auto;
+        /* enable horizontal scroll */
+        scroll-snap-type: x mandatory;
+        gap: 15px;
+
+        padding: 10px;
+        margin-left: 0;
+        scrollbar-width: none;
+        /* hide scrollbar firefox */
+    }
+
+    /* hide scrollbar chrome */
+    .destination-grid-div::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* each card becomes slide */
+    .destination-grid-div>div {
+        flex: 0 0 85%;
+        /* card width (visible like slider) */
+        scroll-snap-align: center;
+    }
+
+    .image-div {
+        width: 100%;
+        height: 190px;
+    }
+
+    .image-div>span {
+        font-size: 28px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .destination-section-main-div {
+        height: auto;
+    }
+}
+/* ================= TAB SCREEN (601px – 1024px) ================= */
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    .destination-section-main-div {
+        height: auto;
+    }
+
+    .destination-grid-div {
+        grid-template-columns: repeat(2, 1fr);
+        /* 2 cards */
+        gap: 25px;
+        margin-left: 0;
+        justify-content: center;
+    }
+
+    .image-div {
+        width: 100%;
+        height: 200px;
+    }
+
+    .image-div>span {
+        font-size: 36px;
+        left: 50%;
+        transform: translateX(-50%);
+        top: 120px;
+    }
+
+    .para-div {
+        width: 100%;
+        padding: 0 10px;
+    }
+}

@@ -1,0 +1,76 @@
+/* ================= DESKTOP (unchanged row) ================= */
+.features-container {
+    width: 100%;
+    height: 250px;
+    background-color: #fffaf2;
+
+    display: flex;
+    align-items: center;
+    padding: 0 60px;
+    margin-top: 100px;
+}
+
+.features-slider {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.feature-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.feature-item img {
+    width: 100px;
+    height: 100px;
+}
+
+
+/* ================= MOBILE (manual swipe only) ================= */
+@media (max-width: 768px) {
+
+    .features-container {
+        overflow: hidden;
+        padding: 0;
+       
+    margin-top: 20px;
+    }
+
+    .features-slider {
+        display: flex;
+
+        overflow-x: auto;
+        /* enable slide */
+        scroll-snap-type: x mandatory;
+        /* snap cards */
+        scroll-behavior: smooth;
+
+        gap: 0;
+        width: 100%;
+
+        scrollbar-width: none;
+        /* hide scrollbar firefox */
+    }
+
+    .features-slider::-webkit-scrollbar {
+        display: none;
+        /* hide scrollbar chrome */
+    }
+
+    .feature-item {
+        flex: 0 0 100%;
+        /* one card full width */
+        width: 100%;
+        height: 250px;
+
+        scroll-snap-align: start;
+        /* snap per card */
+
+        justify-content: center;
+        align-items: center;
+    }
+}

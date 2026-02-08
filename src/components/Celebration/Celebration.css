@@ -1,0 +1,298 @@
+.celebration-main-div{
+  
+    margin-top:40px;
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+   
+    align-items: center;
+    justify-content: center;
+}
+
+
+.celebration-middle-data-div>div{
+    margin: auto;
+}
+.celebration-main-div {
+    width: 100%;
+    padding: 24px 40px;
+    box-sizing: border-box;
+}
+
+.celebration-heading-div h1 {
+    font-size: 40px;
+    font-weight: 600;
+  font-family: samibold;
+
+}
+
+
+/* normal */
+.tab {
+    padding: 12px 32px;
+    background: #ffffff;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+
+}
+
+/* hover */
+.tab:hover {
+    background: #f2f2f2;
+    
+}
+
+/*active one */
+.tab.active {
+    background: #65ceec;
+    color: white;
+   
+ 
+  
+}
+
+/* Main filter bar */
+.celebration-middle-data-div {
+    display: flex;
+    align-items: center;
+    
+   
+    padding: 12px 14px;
+    border-radius: 14px;
+    width:1200px;
+   
+
+}
+
+
+
+/* Festivals / Events wrapper */
+.celebration-middle-data-div>div:first-child {
+        display: flex;
+            border: 1.5px solid #000;
+            border-radius: 30px;
+            overflow: hidden;
+           padding: 0;
+              width: 25%;
+   
+}
+
+.celebration-middle-data-div>div:first-child div {
+    flex: 1;
+
+    text-align: center;
+    cursor: pointer;
+    font-size: 16px;
+   
+    font-weight: 500;
+
+        font-size: 14px;
+        cursor: pointer;
+    
+        color: #000;
+    padding: 15px 0;
+   
+    background-color: #fff;
+    
+    transition: background 0.3s ease;
+}
+
+/* Hover effect */
+.celebration-middle-data-div>div:first-child div:hover {
+    background-color: #f2f2f2;
+}
+
+/* Active button */
+.celebration-middle-data-div>div:first-child div.active {
+    background-color: #65ceec;
+    color: #fff;
+}
+
+
+/* States button */
+.celebration-middle-data-div>div:nth-child(2) {
+   
+    color: #100f0f;
+    padding: 7px 45px;
+    border-radius: 6px;
+    font-size: 19px;
+    font-weight: 600;
+    cursor: pointer;
+    border:1.5px solid black;
+    background-color: #65ceec;
+}
+
+
+/* remove default p margin */
+.celebration-middle-data-div>div:nth-child(2) p {
+    margin: 0;
+    text-transform: capitalize;
+    padding:5px 50px;
+ 
+   
+}
+
+/* Dropdown containers */
+.celebration-middle-data-div>div:nth-child(3),
+.celebration-middle-data-div>div:nth-child(4) {
+    display: flex;
+    background-color: #65ceec;
+}
+
+/* Dropdowns */
+.celebration-middle-data-div select {
+    padding: 15px 70px;
+    border: 1.5px solid #000;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #fff;
+    cursor: pointer;
+    outline: none;
+    
+}
+
+/* Content section */
+.event-festival-content-div {
+    margin-top: 30px;
+}
+.state-link{
+    text-decoration: none;
+    color: black;
+    
+}
+/* =========================
+   RESULT CARDS (NEW ONLY)
+   ========================= */
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 25px;
+    width: 1200px;
+}
+
+.result-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.card-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.view-btn {
+    margin-top: 8px;
+    padding: 8px 16px;
+    background: #65ceec;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+/* ==========================
+   Dropdowns (select & option)
+========================== */
+.celebration-middle-data-div select {
+    padding: 15px 70px;
+    /* padding inside the select */
+    border: 1.5px solid #000;
+    border-radius: 6px;
+    font-size: 16px;
+    /* increased font size */
+    font-weight: 600;
+    /* make the text bold */
+    background-color: #fff;
+    cursor: pointer;
+    outline: none;
+}
+
+/* Option padding */
+.celebration-middle-data-div select option {
+
+    /* padding inside each option */
+    font-size: 16px;
+    /* match select font size */
+    font-weight: 500;
+    /* slightly less than the select itself for distinction */
+}
+
+/* Optional: make placeholder text bold */
+.celebration-middle-data-div select option:disabled {
+    font-weight: 600;
+    font-size: 50px;
+    color: #000;
+}
+@media (max-width: 1024px) {
+
+    .celebration-middle-data-div {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: center;
+    }
+
+    .celebration-middle-data-div select {
+        padding: 8px 20px;
+    }
+
+    .celebration-heading-div h1 {
+        font-size: 32px;
+        text-align: center;
+    }
+}
+@media (max-width: 600px) {
+
+    .celebration-main-div {
+        padding: 15px;
+        gap: 18px;
+    }
+
+    .celebration-heading-div h1 {
+        font-size: 26px;
+        text-align: center;
+    }
+
+    /* stack everything vertically */
+    .celebration-middle-data-div {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    /* festivals/events toggle */
+    .celebration-middle-data-div>div:first-child {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .celebration-middle-data-div>div:first-child div {
+        flex: 1;
+        text-align: center;
+        padding: 10px 0px;
+    }
+
+    /* states button full width */
+    .celebration-middle-data-div>div:nth-child(2) {
+        width: 100%;
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    /* dropdowns full width */
+    .celebration-middle-data-div select {
+        width: 100%;
+        padding: 10px 100px;
+       
+    }
+}

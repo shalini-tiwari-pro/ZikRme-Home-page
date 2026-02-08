@@ -1,0 +1,196 @@
+.main-home-data-div{
+   
+    width:700px;
+  
+  margin-top: 100px;
+    margin-left:150px;
+    display: flex;
+    flex-direction: column;
+ 
+position: relative;
+
+    
+}
+
+
+.data-heading-div h1{
+    color: white;
+    font-size: 68px;
+    font-family: semiBold;
+    width: fit-content;
+        height: fit-content;
+       
+      
+}
+.data-para-div>p{
+    color:white;
+    font-size: 20px;
+    font-family: semiBold;
+    position: absolute;
+    top:120px
+}
+.data-btn-div{
+    display:flex;
+    justify-content: space-between;
+    position: absolute;
+   top:180px
+   
+   
+}
+.data-left-btn-div{
+    display: flex;
+    width:400px;
+    justify-content: space-between;
+
+}
+
+.plan-your-trip-btn,.book-your-trip-btn{
+    padding:10px 40px;
+    border-radius: 5px;
+    border:none;
+    outline:none;
+    color:rgb(8, 103, 187);
+    border: 1px solid rgb(15, 118, 202);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+
+}
+.weekend-gateway-zikrme-btn-div{
+
+    
+  
+   
+        border-radius: 50%;
+   position: absolute;
+top:300px;
+left:950px;
+
+}
+.weekend-gateway-zikrme-btn{
+    border-radius: 50%;
+    width: 90px;
+    color: white;
+        height: 90px;
+        border: none;
+            outline: none;
+            background-color: rgb(56, 195, 237);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: rgba(19, 18, 18, 0.35) 0px 5px 15px;
+}
+.weekend-gateway-zikrme-btn:hover{
+    background-color: rgb(22, 146, 228);
+    transform: scale(1.02)
+}
+.plan-your-trip-btn:hover,.book-your-trip-btn:hover{
+    background-color: rgb(8, 116, 211);
+    color: white;
+    box-shadow: rgba(19, 18, 18, 0.35) 0px 5px 15px;
+        transform: scale(1.02)
+}
+/* =========================================
+   TABLET RESPONSIVE (≤ 992px)
+========================================= */
+@media (max-width: 992px) {
+
+    .main-home-data-div {
+        width: 90%;
+        margin-left: 40px;
+        margin-top: 80px;
+    }
+
+    .data-heading-div h1 {
+        font-size: 48px;
+    }
+
+    .data-para-div>p {
+        font-size: 18px;
+        top: 100px;
+    }
+
+    .data-btn-div {
+        top: 160px;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .weekend-gateway-zikrme-btn-div {
+        left: 70%;
+        top: 260px;
+    }
+
+    .weekend-gateway-zikrme-btn {
+        width: 75px;
+        height: 75px;
+    }
+}
+
+
+
+/* =========================================
+   MOBILE RESPONSIVE (≤ 768px)
+========================================= */
+@media (max-width: 768px) {
+
+    .main-home-data-div {
+        width: 95%;
+        margin: 120px auto;
+        align-items: center;
+        text-align: center;
+    }
+
+    .data-heading-div h1 {
+        font-size: 32px;
+    }
+
+    .data-para-div>p {
+        position: static;
+        /* remove absolute only for mobile */
+        margin-top: 10px;
+    }
+
+    .data-btn-div {
+        position: static;
+        /* stack naturally */
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 15px;
+        align-items: center;
+    }
+
+    .data-left-btn-div {
+        width: 100%;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .plan-your-trip-btn,
+    .book-your-trip-btn {
+        width: 100%;
+    }
+
+    .weekend-gateway-zikrme-btn-div {
+        position: static;
+        margin-top: 20px;
+    }
+
+    .weekend-gateway-zikrme-btn {
+        width: 65px;
+        height: 65px;
+    }
+}
+
+
+
+/* =========================================
+   SMALL MOBILE (≤ 480px)
+========================================= */
+@media (max-width: 480px) {
+
+    .data-heading-div h1 {
+        font-size: 26px;
+    }
+
+    .data-para-div>p {
+        font-size: 14px;
+    }
+}
